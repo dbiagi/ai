@@ -1,0 +1,14 @@
+# Log/OS Files
+*.log
+
+# IntelliJ
+.idea/
+.vscode/
+
+# AIs
+.claude/
+
+# Env files
+.env
+
+docs/superpowers
